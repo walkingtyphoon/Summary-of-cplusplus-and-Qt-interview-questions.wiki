@@ -3,14 +3,14 @@
 ***
 
 # 目录:
-1.[C++](https://github.com/walkingtyphoon/shark-s-book/wiki/C-Plus-Plus)
-2.[面向对象](https://github.com/walkingtyphoon/shark-s-book/wiki/Object-oriented-programming)
-3.[STL](https://github.com/walkingtyphoon/shark-s-book/wiki/STL)
-4.[数据结构](https://github.com/walkingtyphoon/shark-s-book/wiki/Data-structure)
-5.[算法](https://github.com/walkingtyphoon/shark-s-book/wiki/Algorithm)
-6.[计算机网络](https://github.com/walkingtyphoon/shark-s-book/wiki/Computer-network)
-7.[Linux操作系统](https://github.com/walkingtyphoon/shark-s-book/wiki/Linux)
-8.[Qt](https://github.com/walkingtyphoon/shark-s-book/wiki/Qt)
+1.[C++](https://github.com/walkingtyphoon/shark-s-book/wiki/C-Plus-Plus)<br>
+2.[面向对象](https://github.com/walkingtyphoon/shark-s-book/wiki/Object-oriented-programming)<br>
+3.[STL](https://github.com/walkingtyphoon/shark-s-book/wiki/STL)<br>
+4.[数据结构](https://github.com/walkingtyphoon/shark-s-book/wiki/Data-structure)<br>
+5.[算法](https://github.com/walkingtyphoon/shark-s-book/wiki/Algorithm)<br>
+6.[计算机网络](https://github.com/walkingtyphoon/shark-s-book/wiki/Computer-network)<br>
+7.[Linux操作系统](https://github.com/walkingtyphoon/shark-s-book/wiki/Linux)<br>
+8.[Qt](https://github.com/walkingtyphoon/shark-s-book/wiki/Qt)<br>
 
 ***
 
