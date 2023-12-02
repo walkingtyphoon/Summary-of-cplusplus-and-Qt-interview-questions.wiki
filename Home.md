@@ -3,8 +3,8 @@
 ***
 
 # 目录:
-1.## [C++](https://github.com/walkingtyphoon/shark-s-book/wiki/C-Plus-Plus)
-2.## [面向对象](https://github.com/walkingtyphoon/shark-s-book/wiki/Object-oriented-programming)
+1.[## C++](https://github.com/walkingtyphoon/shark-s-book/wiki/C-Plus-Plus)
+2.[面向对象](https://github.com/walkingtyphoon/shark-s-book/wiki/Object-oriented-programming)
 3.## [STL](https://github.com/walkingtyphoon/shark-s-book/wiki/STL)
 4.## [数据结构](https://github.com/walkingtyphoon/shark-s-book/wiki/Data-structure)
 5.## [算法](https://github.com/walkingtyphoon/shark-s-book/wiki/Algorithm)
