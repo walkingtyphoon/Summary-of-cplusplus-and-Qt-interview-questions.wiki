@@ -1,6 +1,3 @@
-# 一些c++以及Qt相关的面试题
-
-
 # 目录:
 ## [C++](https://github.com/walkingtyphoon/shark-s-book/wiki/C-Plus-Plus)<br>
 ## [面向对象](https://github.com/walkingtyphoon/shark-s-book/wiki/Object-oriented-programming)<br>
