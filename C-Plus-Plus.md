@@ -277,3 +277,79 @@ c++的内存结构的话主要分为五个区:
 
 总体来说，静态转换更适用于开发者有明确掌控并确保安全性的情况，而动态转换更适用于处理多态类型的情况，能够在运行时检查类型信息。
 
+# 下面的程序有什么问题,输出结果是多少?为什么,应该如何改进呢?
+
+```c++
+#include <iostream>
+#include <vector>
+#include <thread>
+
+using std::vector;
+using std::thread;
+
+void modifyData(const std::vector<int>& data, int id) {
+    for (int i = 0; i < 1000; ++i) {
+        // 1
+        data.push_back(id * 1000 + i);
+    }
+}
+
+int main() {
+	std::vector<int> data;
+    std::thread t1(modifyData, data, 1);
+    std::thread t2(modifyData, data, 2);
+
+    t1.join();
+    t2.join();
+
+    std::cout << "Data size: " << data.size() << std::endl;
+
+    return 0;
+}
+```
+
+## 问题:
+
+1. ### 使用`const`元素无法上传
+
+2. ### 线程传递函数引用的时候需要使用`std::ref()`;
+
+## 改进方式
+
+## 需要在1处加锁,使用`std::lock_guard()`锁上`std::mutex`,然后在主函数中创建锁
+
+## 改进后的代码
+
+```c++
+#include <iostream>
+#include <vector>
+#include <thread>
+
+using std::vector;
+using std::thread;
+using std::mutex;
+using std::lock_guard;
+
+
+void modifyData(std::vector<int> &data, int id, mutex &mtx) {
+    for (int i = 0; i < 1000; ++i) {
+        lock_guard<mutex> lock(mtx);
+        data.push_back(id * 1000 + i);
+    }
+}
+
+int main() {
+    vector<int> data;
+    mutex mtx;
+    thread t1(modifyData, std::ref(data), 1, std::ref(mtx));
+    thread t2(modifyData, std::ref(data), 2, std::ref(mtx));
+
+    t1.join();
+    t2.join();
+
+    std::cout << "Data size: " << data.size() << std::endl;
+
+    return 0;
+}
+```
+
