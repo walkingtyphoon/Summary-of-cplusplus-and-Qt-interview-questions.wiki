@@ -9,5 +9,6 @@
 ## [Linux操作系统](https://github.com/walkingtyphoon/shark-s-book/wiki/Linux)<br>
 ## [Qt](https://github.com/walkingtyphoon/shark-s-book/wiki/Qt)<br>
 ## [SQL](https://github.com/walkingtyphoon/Summary-of-cplusplus-and-Qt-interview-questions/wiki/SQL)
+## [编程题](https://github.com/walkingtyphoon/Summary-of-cplusplus-and-Qt-interview-questions/wiki/Programming-questions)
 
 # 如果你也希望加入我们,请联系我们walking_typhoon@163.com
